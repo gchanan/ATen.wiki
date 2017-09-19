@@ -1,4 +1,4 @@
-Behavior for `m_resize_`, `m_view`, `m_expand`
+Behavior for `m_resize_`, `m_view`, `m_expand` (if expand operated as in NumPy)
 
 With only {}, {0}:
 
