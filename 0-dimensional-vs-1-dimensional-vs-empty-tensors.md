@@ -27,7 +27,7 @@ With {2}:
 **Explanation**<br>
 `m_resize_` always works and is always the size of the RHS<br>
 `m_view` works if the number of elements remains the same (note: number of dimensions don't matter)<br>
-`m_expand` follows the following rules:
+`m_expand` follows these rules:
 > When operating on two arrays, NumPy compares their shapes element-wise. It starts with the trailing
 > dimensions, and works its way forward. Two dimensions are compatible when<br>
 > they are equal, or<br>
